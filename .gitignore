@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# CSV 輸出檔
+*.csv
+
+# 環境
+.venv/
+.env/
+venv/
